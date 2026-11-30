@@ -7,8 +7,21 @@
     "keywords": [
         "opentelemetry",
         "semantic-conventions",
+        "llm-observability",
+        "ai-agents",
         "ctxflow"
     ],
+    "authors": [
+        {
+            "name": "ctxflow",
+            "homepage": "https://ctxflow.sh"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ctxflow-sh/ctxflow-edge/issues",
+        "source": "https://github.com/ctxflow-sh/ctxflow-edge",
+        "docs": "https://docs.ctxflow.sh"
+    },
     "require": {
         "php": ">=8.2"
     },
