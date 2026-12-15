@@ -8,7 +8,7 @@ namespace Ctxflow\Semconv;
 
 final class Semconv
 {
-    public const SEMCONV_VERSION = '0.6.0a19';
+    public const SEMCONV_VERSION = '0.7.0a21';
 
     // --- C1: Source identity and version (ingest spans and chunk metadata) ---
 
